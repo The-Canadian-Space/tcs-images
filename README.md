@@ -23,7 +23,6 @@ The official image library for **The Canadian Space**. Social graphics, article 
 ### Current Content
 
 - 📱 **Social Media Graphics** - Images for posts, banners, and promotional content across platforms
-- 📚 **Monthly Deep-Dives** - Visual assets for in-depth monthly articles and features
 
 ## Why a Separate Repo?
 
@@ -51,8 +50,7 @@ Current structure (expanding as The Canadian Space grows):
 
 ```
 tcs-images/
-├── social-media/       # Content for Twitter, Facebook, Instagram, etc.
-└── monthly-deep-dives/ # Visual assets for monthly feature articles
+└── social-media/       # Content for Twitter, Facebook, Instagram, etc.
 ```
 
 ## Rules of the Road
